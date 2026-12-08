@@ -16,7 +16,7 @@
         <repository>
             <id>jfrog-releases</id>
             <name>JFrog Maven Repository</name>
-            <url>http://18.60.62.134:8081/artifactory/maven-local</url>
+            <url>http://localhost:8081/artifactory/maven-local</url>
         </repository>
     </distributionManagement>
 
